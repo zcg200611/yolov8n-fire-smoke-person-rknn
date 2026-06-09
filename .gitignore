@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+
+# Local datasets and training outputs
+datasets/
+FASDD_CV/
+runs/
+
+# Model artifacts
+*.pt
+*.onnx
+*.rknn
+models/*
+!models/.gitkeep
+!models/README.md
+
+# Local path configs and generated calibration lists
+configs/fire_smoke_fasdd.yaml
+configs/rknn_calibration*.txt
+configs/*local*.yaml
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

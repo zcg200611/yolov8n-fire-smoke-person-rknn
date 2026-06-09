@@ -1,0 +1,8 @@
+path: /path/to/datasets/person_fire_smoke_autoperson
+train: /path/to/datasets/person_fire_smoke_autoperson/train_firex2.txt
+val: /path/to/datasets/person_fire_smoke_autoperson/val.txt
+test: /path/to/datasets/person_fire_smoke_autoperson/test.txt
+names:
+  0: fire
+  1: smoke
+  2: person
