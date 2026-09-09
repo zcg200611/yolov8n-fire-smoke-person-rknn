@@ -141,16 +141,3 @@ python tools/convert_onnx_to_rknn_int8.py \
   --target-platform rv1106
 ```
 
-## GitHub 上传说明
-
-默认不提交以下内容：
-
-- 数据集：`datasets/`, `FASDD_CV/`
-- 训练输出：`runs/`
-- 虚拟环境：`.venv/`
-- 模型产物：`*.pt`, `*.onnx`, `*.rknn`
-- 本机绝对路径配置和校准列表
-
-如果需要发布模型，建议使用 GitHub Releases 或外部对象存储，并在 README 中写明下载地址和 SHA256。
-
-更多训练过程和部署排查见 [PROJECT_LOG.md](PROJECT_LOG.md) 和 [RKNN_CONVERT.md](RKNN_CONVERT.md)。
